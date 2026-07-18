@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Társadalmi folyamatok, alkalmazott módszertanok konferencia</title>
+    <link rel="icon" type="image/png" href="tamok_kicsi.png">
+    <style>
+        :root {
+            --primary-blue: #1e3a8a; /* Mélykék a logóból */
+            --primary-green: #10b981; /* Zöld a logóból */
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* Navigáció */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        .logo-container img {
+            height: 60px; /* Ide jön a logó */
+            margin-right: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin-left: 1.5rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-green);
+        }
+
+        /* Hero Szekció */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue), #2563eb);
+            color: var(--white);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #059669;
+        }
+
+        /* Tartalom (Szekciók) */
+        section {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        section h2 {
+            color: var(--primary-blue);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-green);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        .text-block {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 1rem;
+            margin-top: 1rem;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Kiemelt doboz a módszertannak */
+        .highlight-box {
+            border-left: 5px solid var(--primary-green);
+            background-color: #ecfdf5;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+        }
+
+        /* Lábléc */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        /* Reszponzivitás mobilon */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links a {
+                margin: 0 0.5rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo-container">
+                <!-- Cseréld ki a src értékét a logód fájlnevére! -->
+                <img src="TAMOK_logo.png" alt="Konferencia Logó">
+            </a>
+            <div class="nav-links">
+                <a href="#rolunk">Rólunk</a>
+                <a href="#temak">Tématerületek</a>
+                <a href="#jelentkezes">Jelentkezés</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>TÁRSADALMI FOLYAMATOK, ALKALMAZOTT MÓDSZERTANOK KONFERENCIA</h1>
+        <p>Interdiszciplináris párbeszéd a kutatásmódszertan kihívásairól és eredményeiről fiatal kutatóknak</p>
+        <a href="https://forms.gle/d6PuBxhbfEhGtfvE8" class="btn">Absztrakt benyújtása</a>
+    </div>
+
+    <section id="rolunk">
+        <h2>A konferenciáról</h2>
+        <div class="text-block">
+            <p>A konferencia célja, hogy bemutatkozási, szakmai fejlődési és kapcsolatépítési lehetőséget biztosítson a graduális és posztgraduális hallgatók, valamint a pályakezdő kutatók számára. A konferencia nyitott minden olyan fiatal szakember előtt, aki kutatásokat folytat, és nyitott az eltérő diszciplínák közötti párbeszédre.</p>
+            <p style="margin-top: 1rem;">Mivel a társadalmi folyamatok vizsgálata több tudományág szoros együttműködését igényli, a konferencia <strong>interdiszciplináris megközelítést</strong> alkalmaz.</p>
+            <br><p><b>A konferencia szervezője:</b> SZAB Neveléstudományi és Pszichológiai Szakbizottság Szociális Képességek Munkabizottság</p>
+            <br><p><b>Időpont:</b> 2026. október 16. <i>A részletes program várhatóan október elején lesz elérhető.</i></p>
+            <p><b>Helyszín:</b> Személyesen: <i>MTA SZAB székház, Szeged Somogyi utca 7.</i> illetve online (Zoom felületen).</p>
+            <p>A konferencián történő részvétel és a regisztráció díjmentes.</p>
+        </div>
+    </section>
+
+    <section id="temak">
+        <h2>Kiemelt tématerületek</h2>
+        <div class="text-block">
+            <p>Kiemelten várjuk az alábbi területek hallgatóinak és kutatóinak jelentkezését:</p>
+            <ul>
+                <li><strong>Társadalomföldrajz és regionális tudományok</strong></li>
+                <li><strong>Gazdaságtudományok és menedzsment</strong></li>
+                <li><strong>Neveléstudomány és pedagógia</strong></li>
+                <li><strong>Szociológia, demográfia és rokon társadalomtudományok</strong></li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Fontos:</strong> A résztvevőktől nem pusztán a végső kutatási eredmények bemutatását várjuk, hanem a mögöttük álló módszertani folyamat, a felmerülő dilemmák, az adatgyűjtési és elemzési kihívások (legyen az kvantitatív, kvalitatív vagy vegyes módszertan) kritikus megvitatását is!
+            </div>
+        </div>
+    </section>
+
+    <section id="jelentkezes">
+        <h2>Jelentkezés és részvétel</h2>
+        <div class="text-block">
+            <p>A maximum 2500 karakteres absztraktok benyújtásának határideje <b>2026. szeptember 27.</b> Kérjük a jelentkezőket, hogy anyagukban fókuszáljanak az alkalmazott kutatásmódszertanra és a gyakorlati megvalósítás során felmerült kihívásokra is.</p>
+            <br>
+            <p>A konferencia során a 10 perces előadásokat 5 perces vita követi. A szekcióbeosztást a szervezők a regisztrációt követően teszi közzé.</p>
+            <br>
+            <p><strong>Kérdése van?</strong> Írjon nekünk: <a href="mailto:tamok@krsk.hu" style="color: var(--primary-blue);">info@tamok-konferencia.hu</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TÁRSADALMI FOLYAMATOK, ALKALMAZOTT MÓDSZERTANOK KONFERENCIA. Minden jog fenntartva.</p>
+    </footer>
+
+</body>
+</html>
